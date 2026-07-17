@@ -1,0 +1,6 @@
+{
+  "name": "CarHub",
+  "description": "Premium car showroom website with custom vehicle inventories, secure booking, dynamic specs comparison, and AI-powered personalized car recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
